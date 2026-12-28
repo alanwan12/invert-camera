@@ -15,3 +15,5 @@ Your browser will ask for permission to use the camera.
 
 ## Notes
 - Loads p5.js and ml5.js from CDN (`@latest`). The code does not actually use ml5.
+- `capture.hide()` is commented out, so p5 also leaves the raw (non-inverted) camera `<video>` element on the page next to or below the canvas, in addition to the inverted canvas.
+- Fixed 390x240 canvas; no controls or other interaction. This README was checked by reading the code, not by running it.
